@@ -1,0 +1,108 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  animation: popIn 0.6s ease;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.9); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #444;
+  background: linear-gradient(45deg, #ff6b6b, #f7b42c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+select, button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+select {
+  background: #f3f3f3;
+  border: 2px solid #ddd;
+}
+
+select:hover {
+  border-color: #6e8efb;
+}
+
+button {
+  background: linear-gradient(45deg, #ff6b6b, #f7b42c);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+canvas {
+  margin: 25px 0;
+  border-radius: 12px;
+  background: #fafafa;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  padding: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+th {
+  background: linear-gradient(45deg, #6e8efb, #a777e3);
+  color: white;
+  font-weight: 600;
+  padding: 12px;
+}
+
+td {
+  border-bottom: 1px solid #eee;
+  padding: 10px;
+  background: #fff;
+  transition: background 0.3s ease;
+}
+
+tr:nth-child(even) td {
+  background: #f9f9f9;
+}
+
+tr:hover td {
+  background: #ffeaa7;
+}
